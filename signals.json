@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02 04:26:07.980490",
+  "generated_at": "2026-12-02 08:07:14.301057",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 164.46
+      "forecast_30d": 164.51
     },
     "VOO": {
       "type": "ETF",
@@ -68,8 +68,8 @@
       "change_pct": 1.39,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below long-term avg",
-      "forecast_30d": null
+      "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
+      "forecast_30d": 95.39
     },
     "AMZN": {
       "type": "STOCK",
@@ -118,8 +118,8 @@
       "change_pct": 2.7,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 132.71
+      "reasons": "Below 50d trend",
+      "forecast_30d": 151.67
     },
     "ASML": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -10%",
-      "forecast_30d": 1576.83
+      "forecast_30d": 1579.57
     },
     "TSM": {
       "type": "STOCK",
@@ -169,7 +169,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -10%",
-      "forecast_30d": 14.81
+      "forecast_30d": 14.83
     },
     "INTA": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Strong Uptrend",
       "confidence": "High",
       "reasons": "Support found, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 100.24
+      "forecast_30d": 99.64
     },
     "GOOG": {
       "type": "STOCK",
