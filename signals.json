@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03 09:00:30.377183",
+  "generated_at": "2026-12-03 12:44:14.785455",
   "signals": {
     "SCHG": {
       "type": "ETF",
-      "signal": "BUY",
+      "signal": "DCA",
       "price": 33.33,
       "change_pct": -0.3,
       "regime": "Neutral",
@@ -13,7 +13,7 @@
     },
     "SMH": {
       "type": "ETF",
-      "signal": "BUY",
+      "signal": "DCA",
       "price": 455.42,
       "change_pct": -2.51,
       "regime": "Bullish",
@@ -23,17 +23,17 @@
     },
     "QTUM": {
       "type": "ETF",
-      "signal": "BUY",
+      "signal": "DCA",
       "price": 127.35,
       "change_pct": -0.08,
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 164.82
+      "forecast_30d": 165.38
     },
     "VOO": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "WAIT",
       "price": 679.17,
       "change_pct": -0.02,
       "regime": "Bullish",
@@ -43,7 +43,7 @@
     },
     "XT": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "WAIT",
       "price": 81.94,
       "change_pct": 0.23,
       "regime": "Bullish",
@@ -53,17 +53,17 @@
     },
     "SCHD": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "WAIT",
       "price": 35.6,
       "change_pct": 0.76,
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 45.01
+      "forecast_30d": 48.11
     },
     "VUG": {
       "type": "ETF",
-      "signal": "BUY",
+      "signal": "DCA",
       "price": 82.62,
       "change_pct": -0.47,
       "regime": "Neutral",
@@ -78,7 +78,7 @@
       "change_pct": -0.0,
       "regime": "Strong Uptrend",
       "confidence": "Medium",
-      "reasons": "Steady",
+      "reasons": "Macro caution",
       "forecast_30d": null
     },
     "ORCL": {
@@ -119,7 +119,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend",
-      "forecast_30d": 154.83
+      "forecast_30d": 154.67
     },
     "ASML": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -12%",
-      "forecast_30d": 1517.91
+      "forecast_30d": 1517.09
     },
     "TSM": {
       "type": "STOCK",
@@ -139,7 +139,7 @@
       "regime": "Bullish",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 475.6
+      "forecast_30d": 475.08
     },
     "EVGO": {
       "type": "STOCK",
@@ -169,7 +169,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -11%",
-      "forecast_30d": 14.7
+      "forecast_30d": 14.76
     },
     "INTA": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Strong Uptrend",
       "confidence": "High",
       "reasons": "Support found",
-      "forecast_30d": 94.14
+      "forecast_30d": 94.08
     },
     "GOOG": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Tax-loss harvest: down -21% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": null
+      "forecast_30d": 321.09
     },
     "TEM": {
       "type": "STOCK",
@@ -214,27 +214,27 @@
   },
   "top_candidates": [
     {
-      "ticker": "SCHG",
-      "score": 3,
-      "signal": "BUY"
-    },
-    {
-      "ticker": "SMH",
-      "score": 3,
-      "signal": "BUY"
-    },
-    {
-      "ticker": "QTUM",
-      "score": 3,
-      "signal": "BUY"
-    },
-    {
-      "ticker": "VUG",
-      "score": 3,
-      "signal": "BUY"
-    },
-    {
       "ticker": "NBIS",
+      "score": 3,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "NVDA",
+      "score": 3,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "ASML",
+      "score": 3,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "TSM",
+      "score": 3,
+      "signal": "BUY"
+    },
+    {
+      "ticker": "BSM",
       "score": 3,
       "signal": "BUY"
     }
