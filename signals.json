@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 15:55:55.570009",
+  "generated_at": "2026-12-04 19:16:51.553107",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 172.85
+      "forecast_30d": 171.65
     },
     "VOO": {
       "type": "ETF",
@@ -68,8 +68,8 @@
       "change_pct": 0.01,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below long-term avg",
-      "forecast_30d": null
+      "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
+      "forecast_30d": 93.76
     },
     "AMZN": {
       "type": "STOCK",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -39% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 148.35
+      "forecast_30d": null
     },
     "LRN": {
       "type": "STOCK",
@@ -119,7 +119,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 119.94
+      "forecast_30d": 141.13
     },
     "ASML": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 1556.04
+      "forecast_30d": 1556.02
     },
     "TSM": {
       "type": "STOCK",
@@ -139,7 +139,7 @@
       "regime": "Bullish",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 486.77
+      "forecast_30d": 487.63
     },
     "EVGO": {
       "type": "STOCK",
@@ -169,7 +169,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -12%",
-      "forecast_30d": 14.31
+      "forecast_30d": 14.28
     },
     "INTA": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Strong Uptrend",
       "confidence": "High",
       "reasons": "Support found",
-      "forecast_30d": 95.9
+      "forecast_30d": 95.99
     },
     "GOOG": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Tax-loss harvest: down -21% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 322.28
+      "forecast_30d": 322.36
     },
     "TEM": {
       "type": "STOCK",
