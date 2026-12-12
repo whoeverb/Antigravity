@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 00:28:46.775225",
+  "generated_at": "2026-12-12 03:31:33.649749",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Below long-term avg",
-      "forecast_30d": null
+      "forecast_30d": 118.54
     },
     "VOO": {
       "type": "ETF",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -45% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 110.68
+      "forecast_30d": 110.5
     },
     "LRN": {
       "type": "STOCK",
@@ -118,8 +118,8 @@
       "change_pct": 1.56,
       "regime": "Pullback",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 84.04
+      "reasons": "Below 50d trend",
+      "forecast_30d": null
     },
     "ASML": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Approaching tax-loss threshold: down -12%",
-      "forecast_30d": 1336.35
+      "forecast_30d": 1333.4
     },
     "TSM": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Strong Uptrend",
       "confidence": "High",
       "reasons": "Support found, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 102.19
+      "forecast_30d": 102.22
     },
     "GOOG": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Tax-loss harvest: down -27% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 295.28
+      "forecast_30d": 295.21
     },
     "TEM": {
       "type": "STOCK",
