@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-18 13:50:20.763403",
+  "generated_at": "2026-12-18 16:24:28.105452",
   "signals": {
     "SCHG": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "BUY",
       "price": 32.68,
       "change_pct": 4.28,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below long-term avg",
-      "forecast_30d": 34.23
+      "forecast_30d": 34.32
     },
     "SMH": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "BUY",
       "price": 468.28,
       "change_pct": 8.33,
       "regime": "Neutral",
@@ -23,53 +23,53 @@
     },
     "QTUM": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "BUY",
       "price": 131.44,
       "change_pct": 5.35,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below long-term avg",
-      "forecast_30d": 133.35
+      "forecast_30d": 133.15
     },
     "VOO": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "BUY",
       "price": 660.95,
       "change_pct": 3.3,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below long-term avg",
-      "forecast_30d": 682.36
+      "forecast_30d": 681.65
     },
     "XT": {
       "type": "ETF",
-      "signal": "WAIT",
+      "signal": "DCA",
       "price": 70.09,
       "change_pct": 3.29,
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 70.88
+      "forecast_30d": 71.05
     },
     "SCHD": {
       "type": "ETF",
-      "signal": "WAIT",
+      "signal": "DCA",
       "price": 33.69,
       "change_pct": 1.57,
       "regime": "Bullish",
       "confidence": "Low",
       "reasons": "Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 26.78
+      "forecast_30d": 23.8
     },
     "VUG": {
       "type": "ETF",
-      "signal": "DCA",
+      "signal": "BUY",
       "price": 80.85,
       "change_pct": 4.39,
       "regime": "Pullback",
       "confidence": "High",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 85.77
+      "forecast_30d": 85.81
     },
     "AMZN": {
       "type": "STOCK",
@@ -78,7 +78,7 @@
       "change_pct": 3.65,
       "regime": "Strong Uptrend",
       "confidence": "Medium",
-      "reasons": "Macro caution, Above 30d forecast trend \u2014 overextended",
+      "reasons": "Above 30d forecast trend \u2014 overextended",
       "forecast_30d": 218.12
     },
     "ORCL": {
@@ -138,8 +138,8 @@
       "change_pct": 7.1,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Approaching tax-loss threshold: down -11%",
-      "forecast_30d": 375.04
+      "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -11%",
+      "forecast_30d": 376.58
     },
     "EVGO": {
       "type": "STOCK",
@@ -169,7 +169,7 @@
       "regime": "Pullback",
       "confidence": "High",
       "reasons": "Support found, Below 50d trend, Above 30d forecast trend \u2014 overextended, Approaching tax-loss threshold: down -16%",
-      "forecast_30d": 9.87
+      "forecast_30d": 10.91
     },
     "INTA": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Tax-loss harvest: down -24% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 306.51
+      "forecast_30d": 306.46
     },
     "TEM": {
       "type": "STOCK",
@@ -214,27 +214,27 @@
   },
   "top_candidates": [
     {
-      "ticker": "NBIS",
+      "ticker": "SCHG",
       "score": 3,
       "signal": "BUY"
     },
     {
-      "ticker": "NVDA",
+      "ticker": "SMH",
       "score": 3,
       "signal": "BUY"
     },
     {
-      "ticker": "ASML",
+      "ticker": "QTUM",
       "score": 3,
       "signal": "BUY"
     },
     {
-      "ticker": "TSM",
+      "ticker": "VOO",
       "score": 3,
       "signal": "BUY"
     },
     {
-      "ticker": "BSM",
+      "ticker": "VUG",
       "score": 3,
       "signal": "BUY"
     }
