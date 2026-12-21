@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 16:51:22.977700",
+  "generated_at": "2026-12-21 19:53:12.131864",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 142.74
+      "forecast_30d": 142.25
     },
     "VOO": {
       "type": "ETF",
@@ -59,7 +59,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 34.97
+      "forecast_30d": 34.96
     },
     "VUG": {
       "type": "ETF",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -32% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 137.14
+      "forecast_30d": 134.4
     },
     "LRN": {
       "type": "STOCK",
@@ -139,7 +139,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -11%",
-      "forecast_30d": 400.68
+      "forecast_30d": 392.09
     },
     "EVGO": {
       "type": "STOCK",
@@ -168,8 +168,8 @@
       "change_pct": 1.02,
       "regime": "Neutral",
       "confidence": "Medium",
-      "reasons": "Support found, Below 50d trend, Approaching tax-loss threshold: down -15%",
-      "forecast_30d": 12.35
+      "reasons": "Support found, Below 50d trend, Above 30d forecast trend \u2014 overextended, Approaching tax-loss threshold: down -15%",
+      "forecast_30d": 12.28
     },
     "INTA": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Bullish",
       "confidence": "Low",
       "reasons": "Support found, Below 50d trend",
-      "forecast_30d": 91.9
+      "forecast_30d": 92.28
     },
     "GOOG": {
       "type": "STOCK",
