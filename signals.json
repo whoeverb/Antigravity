@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 14:59:07.908600",
+  "generated_at": "2026-12-22 17:37:41.972292",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -28,8 +28,8 @@
       "change_pct": -0.82,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below long-term avg",
-      "forecast_30d": null
+      "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
+      "forecast_30d": 161.53
     },
     "VOO": {
       "type": "ETF",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -32% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 120.1
+      "forecast_30d": 121.2
     },
     "LRN": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Bullish",
       "confidence": "Low",
       "reasons": "Support found, Below 50d trend",
-      "forecast_30d": 91.99
+      "forecast_30d": 91.85
     },
     "GOOG": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Tax-loss harvest: down -21% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 323.08
+      "forecast_30d": 346.47
     },
     "TEM": {
       "type": "STOCK",
