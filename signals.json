@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 14:52:33.054412",
+  "generated_at": "2026-12-23 17:28:34.600194",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -9,7 +9,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 65.72
+      "forecast_30d": 72.76
     },
     "SMH": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Steady",
-      "forecast_30d": 410.6
+      "forecast_30d": 171.25
     },
     "VOO": {
       "type": "ETF",
@@ -39,7 +39,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 1465.38
+      "forecast_30d": 1312.68
     },
     "XT": {
       "type": "ETF",
@@ -59,7 +59,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 55.41
+      "forecast_30d": 54.96
     },
     "VUG": {
       "type": "ETF",
@@ -69,7 +69,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 206.11
+      "forecast_30d": 194.26
     },
     "AMZN": {
       "type": "STOCK",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Steady",
-      "forecast_30d": 115.6
+      "forecast_30d": 115.57
     },
     "LRN": {
       "type": "STOCK",
@@ -119,7 +119,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Steady",
-      "forecast_30d": 859.45
+      "forecast_30d": 958.01
     },
     "ASML": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Steady",
-      "forecast_30d": 4889.8
+      "forecast_30d": 1675.28
     },
     "TSM": {
       "type": "STOCK",
@@ -139,7 +139,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Steady",
-      "forecast_30d": 405.86
+      "forecast_30d": 405.54
     },
     "EVGO": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Steady",
-      "forecast_30d": 339.14
+      "forecast_30d": 339.31
     },
     "TEM": {
       "type": "STOCK",
