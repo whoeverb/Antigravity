@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28 17:45:18.548644",
+  "generated_at": "2026-12-28 20:57:15.203155",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 150.8
+      "forecast_30d": 150.88
     },
     "VOO": {
       "type": "ETF",
@@ -69,7 +69,7 @@
       "regime": "Pullback",
       "confidence": "High",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 98.7
+      "forecast_30d": 98.62
     },
     "AMZN": {
       "type": "STOCK",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -32% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 101.58
+      "forecast_30d": 93.44
     },
     "LRN": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 1807.33
+      "forecast_30d": 1763.27
     },
     "TSM": {
       "type": "STOCK",
@@ -139,7 +139,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -13%",
-      "forecast_30d": 438.92
+      "forecast_30d": 411.24
     },
     "EVGO": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Below 50d trend",
-      "forecast_30d": 94.97
+      "forecast_30d": 94.96
     },
     "GOOG": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Tax-loss harvest: down -20% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 349.65
+      "forecast_30d": 349.62
     },
     "TEM": {
       "type": "STOCK",
