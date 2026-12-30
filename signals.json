@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30 15:04:46.919875",
+  "generated_at": "2026-12-30 17:51:25.555476",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -9,7 +9,7 @@
       "regime": "Pullback",
       "confidence": "High",
       "reasons": "Below long-term avg",
-      "forecast_30d": 34.45
+      "forecast_30d": 34.89
     },
     "SMH": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 147.89
+      "forecast_30d": 147.83
     },
     "VOO": {
       "type": "ETF",
@@ -39,7 +39,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 705.18
+      "forecast_30d": 704.87
     },
     "XT": {
       "type": "ETF",
@@ -49,7 +49,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 76.09
+      "forecast_30d": 76.05
     },
     "SCHD": {
       "type": "ETF",
@@ -59,7 +59,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 42.5
+      "forecast_30d": 39.02
     },
     "VUG": {
       "type": "ETF",
@@ -68,8 +68,8 @@
       "change_pct": -0.55,
       "regime": "Pullback",
       "confidence": "High",
-      "reasons": "Above 30d forecast trend \u2014 overextended, Below long-term avg",
-      "forecast_30d": 71.72
+      "reasons": "Below long-term avg",
+      "forecast_30d": 85.76
     },
     "AMZN": {
       "type": "STOCK",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -35% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 98.8
+      "forecast_30d": 98.92
     },
     "LRN": {
       "type": "STOCK",
@@ -118,8 +118,8 @@
       "change_pct": -1.23,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 107.47
+      "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
+      "forecast_30d": 170.92
     },
     "ASML": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 1626.04
+      "forecast_30d": 1627.17
     },
     "TSM": {
       "type": "STOCK",
@@ -188,8 +188,8 @@
       "change_pct": -0.17,
       "regime": "Bullish",
       "confidence": "Medium",
-      "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 75.34
+      "reasons": "Below 50d trend",
+      "forecast_30d": 95.78
     },
     "GOOG": {
       "type": "STOCK",
