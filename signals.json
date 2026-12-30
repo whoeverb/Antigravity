@@ -1,111 +1,111 @@
 {
-  "generated_at": "2026-12-29 18:10:37.138323",
+  "generated_at": "2026-12-30 15:04:46.919875",
   "signals": {
     "SCHG": {
       "type": "ETF",
       "signal": "BUY",
-      "price": 33.64,
-      "change_pct": -0.36,
+      "price": 33.44,
+      "change_pct": -0.59,
       "regime": "Pullback",
       "confidence": "High",
-      "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 35.82
+      "reasons": "Below long-term avg",
+      "forecast_30d": 34.45
     },
     "SMH": {
       "type": "ETF",
       "signal": "BUY",
-      "price": 451.88,
-      "change_pct": 0.72,
+      "price": 444.03,
+      "change_pct": -1.7,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 566.8
+      "forecast_30d": 545.38
     },
     "QTUM": {
       "type": "ETF",
       "signal": "BUY",
-      "price": 127.43,
-      "change_pct": -0.97,
+      "price": 126.54,
+      "change_pct": -0.7,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 147.8
+      "forecast_30d": 147.89
     },
     "VOO": {
       "type": "ETF",
       "signal": "DCA",
-      "price": 679.22,
-      "change_pct": -0.21,
+      "price": 676.87,
+      "change_pct": -0.35,
       "regime": "Bullish",
       "confidence": "Medium",
-      "reasons": "Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 724.01
+      "reasons": "Steady",
+      "forecast_30d": 705.18
     },
     "XT": {
       "type": "ETF",
       "signal": "DCA",
-      "price": 71.79,
-      "change_pct": -0.47,
+      "price": 71.71,
+      "change_pct": -0.11,
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 77.82
+      "forecast_30d": 76.09
     },
     "SCHD": {
       "type": "ETF",
       "signal": "DCA",
-      "price": 34.93,
-      "change_pct": 0.32,
+      "price": 34.97,
+      "change_pct": 0.11,
       "regime": "Bullish",
       "confidence": "Medium",
-      "reasons": "Steady",
-      "forecast_30d": null
+      "reasons": "Below 30d forecast trend \u2014 potential dip entry",
+      "forecast_30d": 42.5
     },
     "VUG": {
       "type": "ETF",
       "signal": "BUY",
-      "price": 83.28,
-      "change_pct": -0.36,
+      "price": 82.82,
+      "change_pct": -0.55,
       "regime": "Pullback",
       "confidence": "High",
-      "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 88.88
+      "reasons": "Above 30d forecast trend \u2014 overextended, Below long-term avg",
+      "forecast_30d": 71.72
     },
     "AMZN": {
       "type": "STOCK",
       "signal": "HOLD",
-      "price": 274.04,
-      "change_pct": -0.06,
+      "price": 273.99,
+      "change_pct": -0.02,
       "regime": "Strong Uptrend",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 278.19
+      "forecast_30d": 278.23
     },
     "ORCL": {
       "type": "STOCK",
       "signal": "SELL",
-      "price": 117.71,
-      "change_pct": -1.94,
+      "price": 115.26,
+      "change_pct": -2.08,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Tax-loss harvest: down -33% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 98.89
+      "reasons": "Tax-loss harvest: down -35% from cost basis. Consider reinvesting in ETF.",
+      "forecast_30d": 98.8
     },
     "LRN": {
       "type": "STOCK",
       "signal": "SELL",
-      "price": 81.09,
-      "change_pct": -1.48,
+      "price": 81.07,
+      "change_pct": -0.02,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -33% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 77.32
+      "forecast_30d": 79.18
     },
     "NBIS": {
       "type": "STOCK",
       "signal": "BUY",
-      "price": 93.86,
-      "change_pct": -1.38,
+      "price": 91.11,
+      "change_pct": -2.93,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend",
@@ -114,42 +114,42 @@
     "NVDA": {
       "type": "STOCK",
       "signal": "BUY",
-      "price": 141.85,
-      "change_pct": 0.01,
+      "price": 140.11,
+      "change_pct": -1.23,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 182.94
+      "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
+      "forecast_30d": 107.47
     },
     "ASML": {
       "type": "STOCK",
       "signal": "BUY",
-      "price": 1402.11,
-      "change_pct": 4.28,
+      "price": 1375.28,
+      "change_pct": -1.91,
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 1669.53
+      "forecast_30d": 1626.04
     },
     "TSM": {
       "type": "STOCK",
       "signal": "BUY",
-      "price": 348.03,
-      "change_pct": -0.02,
+      "price": 342.59,
+      "change_pct": -1.56,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -13%",
-      "forecast_30d": 396.32
+      "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -15%",
+      "forecast_30d": 390.08
     },
     "EVGO": {
       "type": "STOCK",
       "signal": "SELL",
-      "price": 1.46,
-      "change_pct": -2.01,
+      "price": 1.49,
+      "change_pct": 2.05,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Tax-loss harvest: down -66% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 1.82
+      "reasons": "Tax-loss harvest: down -65% from cost basis. Consider reinvesting in ETF.",
+      "forecast_30d": 1.77
     },
     "BRK.B": {
       "type": "STOCK",
@@ -164,52 +164,52 @@
     "BSM": {
       "type": "STOCK",
       "signal": "BUY",
-      "price": 13.31,
-      "change_pct": 0.45,
+      "price": 13.44,
+      "change_pct": 0.98,
       "regime": "Pullback",
       "confidence": "High",
-      "reasons": "Below 50d trend, Approaching tax-loss threshold: down -12%",
+      "reasons": "Below 50d trend, Approaching tax-loss threshold: down -11%",
       "forecast_30d": null
     },
     "INTA": {
       "type": "STOCK",
       "signal": "SELL",
-      "price": 42.07,
-      "change_pct": 1.74,
+      "price": 42.35,
+      "change_pct": 0.67,
       "regime": "Strong Uptrend",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -39% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 39.07
+      "forecast_30d": 39.68
     },
     "KO": {
       "type": "STOCK",
-      "signal": "HOLD",
-      "price": 94.86,
-      "change_pct": 0.84,
+      "signal": "BUY",
+      "price": 94.7,
+      "change_pct": -0.17,
       "regime": "Bullish",
       "confidence": "Medium",
-      "reasons": "Steady",
-      "forecast_30d": 94.92
+      "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
+      "forecast_30d": 75.34
     },
     "GOOG": {
       "type": "STOCK",
       "signal": "SELL",
-      "price": 285.76,
-      "change_pct": -1.19,
+      "price": 281.75,
+      "change_pct": -1.4,
       "regime": "Neutral",
       "confidence": "Medium",
-      "reasons": "Tax-loss harvest: down -21% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 298.22
+      "reasons": "Tax-loss harvest: down -22% from cost basis. Consider reinvesting in ETF.",
+      "forecast_30d": null
     },
     "TEM": {
       "type": "STOCK",
       "signal": "BUY",
-      "price": 65.79,
-      "change_pct": -1.17,
+      "price": 64.84,
+      "change_pct": -1.44,
       "regime": "Strong Uptrend",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 77.12
+      "forecast_30d": 73.27
     }
   },
   "top_candidates": [
