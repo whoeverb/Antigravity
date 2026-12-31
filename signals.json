@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31 15:16:39.998772",
+  "generated_at": "2026-12-31 17:59:29.261135",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -9,7 +9,7 @@
       "regime": "Pullback",
       "confidence": "High",
       "reasons": "Above 30d forecast trend \u2014 overextended, Below long-term avg",
-      "forecast_30d": 26.54
+      "forecast_30d": 27.47
     },
     "SMH": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 148.04
+      "forecast_30d": 148.05
     },
     "VOO": {
       "type": "ETF",
@@ -38,8 +38,8 @@
       "change_pct": -0.89,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Above 30d forecast trend \u2014 overextended, Below long-term avg",
-      "forecast_30d": 413.77
+      "reasons": "Below long-term avg",
+      "forecast_30d": null
     },
     "XT": {
       "type": "ETF",
@@ -49,7 +49,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Steady",
-      "forecast_30d": 74.99
+      "forecast_30d": null
     },
     "SCHD": {
       "type": "ETF",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -36% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 90.73
+      "forecast_30d": 101.42
     },
     "LRN": {
       "type": "STOCK",
@@ -118,8 +118,8 @@
       "change_pct": -2.46,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 121.63
+      "reasons": "Below 50d trend",
+      "forecast_30d": null
     },
     "ASML": {
       "type": "STOCK",
@@ -129,7 +129,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 1542.6
+      "forecast_30d": 1528.04
     },
     "TSM": {
       "type": "STOCK",
@@ -139,7 +139,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry, Approaching tax-loss threshold: down -15%",
-      "forecast_30d": 389.98
+      "forecast_30d": 390.02
     },
     "EVGO": {
       "type": "STOCK",
@@ -189,7 +189,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Below 50d trend",
-      "forecast_30d": 94.54
+      "forecast_30d": 94.61
     },
     "GOOG": {
       "type": "STOCK",
