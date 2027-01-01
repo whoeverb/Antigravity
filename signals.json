@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01 15:48:53.680297",
+  "generated_at": "2027-01-01 18:21:50.743807",
   "signals": {
     "SCHG": {
       "type": "ETF",
@@ -19,7 +19,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 514.38
+      "forecast_30d": 515.62
     },
     "QTUM": {
       "type": "ETF",
@@ -29,7 +29,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Below 30d forecast trend \u2014 potential dip entry, Below long-term avg",
-      "forecast_30d": 145.8
+      "forecast_30d": 146.0
     },
     "VOO": {
       "type": "ETF",
@@ -59,7 +59,7 @@
       "regime": "Bullish",
       "confidence": "Medium",
       "reasons": "Above 30d forecast trend \u2014 overextended",
-      "forecast_30d": 24.06
+      "forecast_30d": 23.56
     },
     "VUG": {
       "type": "ETF",
@@ -68,8 +68,8 @@
       "change_pct": -1.02,
       "regime": "Pullback",
       "confidence": "High",
-      "reasons": "Below long-term avg",
-      "forecast_30d": null
+      "reasons": "Above 30d forecast trend \u2014 overextended, Below long-term avg",
+      "forecast_30d": 53.25
     },
     "AMZN": {
       "type": "STOCK",
@@ -89,7 +89,7 @@
       "regime": "Neutral",
       "confidence": "Low",
       "reasons": "Tax-loss harvest: down -37% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": 93.67
+      "forecast_30d": 93.68
     },
     "LRN": {
       "type": "STOCK",
@@ -128,8 +128,8 @@
       "change_pct": -0.98,
       "regime": "Neutral",
       "confidence": "Low",
-      "reasons": "Below 50d trend, Below 30d forecast trend \u2014 potential dip entry",
-      "forecast_30d": 1519.43
+      "reasons": "Below 50d trend",
+      "forecast_30d": null
     },
     "TSM": {
       "type": "STOCK",
@@ -199,7 +199,7 @@
       "regime": "Neutral",
       "confidence": "Medium",
       "reasons": "Tax-loss harvest: down -24% from cost basis. Consider reinvesting in ETF.",
-      "forecast_30d": null
+      "forecast_30d": 264.55
     },
     "TEM": {
       "type": "STOCK",
